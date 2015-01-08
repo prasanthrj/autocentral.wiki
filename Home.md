@@ -25,15 +25,15 @@ PDF (Yet to start on this)
 
 Login Page
 
-![Login page](http://i.imgur.com/U6hJtHw)
+![Login page](http://i.imgur.com/U6hJtHw.png)
 
 Home Page 
 
-![home Page](http://i.imgur.com/aTE2yCE)
+![home Page](http://i.imgur.com/aTE2yCE.png)
 
 Test Runs
 
-![Test runs](http://i.imgur.com/Xk6zE94)
+![Test runs](http://i.imgur.com/Xk6zE94.png)
 
 Reporting Page
 
