@@ -1,4 +1,4 @@
-![Login Page](http://imgur.com/U6hJtHw)I was looking for good automation reporting tools which can be integrated with Selenium , Jmeter and API but couldnt find any good UI Implementations with test repository capabilities. I started to design one on ROR + Twitter Bootstrap.
+I was looking for good automation reporting tools which can be integrated with Selenium , Jmeter and API but couldn't find any good UI Implementations with test repository and management capabilities. I started to design one on ROR + Twitter Bootstrap.
 
 There were few good ones like ReporterNG , XLST reporting which were built on JUNIT reports but I was looking for something with HTML Reports etc.
 
@@ -25,17 +25,17 @@ PDF (Yet to start on this)
 
 Login Page
 
-![Login page](http://imgur.com/U6hJtHw)
+![Login page](http://i.imgur.com/U6hJtHw)
 
 Home Page 
 
-![home Page](http://imgur.com/aTE2yCE)
+![home Page](http://i.imgur.com/aTE2yCE)
 
 Test Runs
 
-![Test runs](http://imgur.com/Xk6zE94)
+![Test runs](http://i.imgur.com/Xk6zE94)
 
 Reporting Page
 
-![](http://imgur.com/ZdF6AHU)
+![Reporting view](http://i.imgur.com/ZdF6AHU.png)
 
